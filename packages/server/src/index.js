@@ -32,8 +32,6 @@ if (protocol === 'HTTPS') {
     cert: fs.readFileSync(
       path.join(process.cwd(), '.config', 'ssl', 'cert.pem')
     ),
-    requestCert: false,
-    rejectUnauthorized: false,
   };
   server = https.createServer(sslOptions, app);
 } else {
